@@ -24,10 +24,10 @@
   },
   "homepage": "https://github.com/nciocpl/loader-pipeline#readme",
   "devDependencies": {
-    "@types/jest": "^29.5.12",
-    "@types/node": "^14.14.20",
-    "jest": "^29.7.0",
-    "winston": "^3.3.3",
-    "winston-null-transport": "git+https://github.com/NCIOCPL/winston-null-transport.git#v1.0.1"
+    "@types/jest": "^29.5.14",
+    "@types/node": "^14.18.63",
+    "jest": "^30.5.2",
+    "winston": "^3.19.0",
+    "winston-null-transport": "github:NCIOCPL/winston-null-transport#copilot/update-dependencies"
   }
 }
